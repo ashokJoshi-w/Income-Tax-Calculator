@@ -1,0 +1,79 @@
+
+body{
+    background-image: url(bg.webp);
+}
+div{
+    margin: 100px;
+    margin-left: 550px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid black;
+    width: 450px;
+    height: 500px;
+    border-radius: 20px;
+    backdrop-filter: blur(1.9px);
+     box-shadow: -13px 10px 20px rgba(0, 0, 0, 0.3);
+
+    
+
+}
+h1{
+    font-size: 40px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+}
+form{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 8px;
+    padding-right: 90px;
+    
+    
+}
+input{
+    border: 1px solid black;
+    border-radius: 20px;
+    height: 30px;
+    width: 250px;
+    display: flex;
+}
+
+button{
+    margin-top: 15px;
+    padding-right: 60px;
+    height: 29px;
+    width: 75px;
+    background-color: rgb(189, 245, 250);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    border-radius: 20px;
+    
+
+}
+
+ button:hover{
+    background-color: rgb(0, 193, 247);
+    width: 75px;
+    height: 28px;
+ }
+ button::placeholder{
+    
+ }
+input::placeholder{
+    padding-left: 30px;
+    font-size: 16px;
+}
+p{
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+h2{
+    font-size: 27px;
+    display: flex ;
+    margin: 20px;
+    padding-right: 150px;
+}
+
+
